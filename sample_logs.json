@@ -1,0 +1,65 @@
+{
+    "logs": [
+        {
+            "correlationId": "abc-123",
+            "timestamp": "2026-01-29T10:00:00Z",
+            "resourceId": "/subscriptions/xxx/resourceGroups/prod-rg/providers/Microsoft.Web/sites/my-api",
+            "level": "Error",
+            "category": "FunctionExecutionLogs",
+            "message": "Unhandled exception: System.Data.SqlClient.SqlException: A network-related or instance-specific error occurred while establishing a connection to SQL Server.",
+            "properties": {
+                "functionName": "ProcessOrders",
+                "invocationId": "inv-001"
+            }
+        },
+        {
+            "correlationId": "def-456",
+            "timestamp": "2026-01-29T10:01:00Z",
+            "resourceId": "/subscriptions/xxx/resourceGroups/prod-rg/providers/Microsoft.Web/sites/my-api",
+            "level": "Warning",
+            "category": "FunctionExecutionLogs",
+            "message": "Request timeout after 30000ms, retrying...",
+            "properties": {
+                "functionName": "SendNotifications",
+                "retryCount": 2
+            }
+        },
+        {
+            "correlationId": "ghi-789",
+            "timestamp": "2026-01-29T10:02:00Z",
+            "resourceId": "/subscriptions/xxx/resourceGroups/prod-rg/providers/Microsoft.Compute/virtualMachines/worker-vm",
+            "level": "Critical",
+            "category": "ResourceHealth",
+            "message": "CPU utilization at 98%. System resources exhausted.",
+            "properties": {
+                "cpuPercent": 98,
+                "memoryPercent": 87
+            }
+        },
+        {
+            "correlationId": "jkl-012",
+            "timestamp": "2026-01-29T10:03:00Z",
+            "resourceId": "/subscriptions/xxx/resourceGroups/prod-rg/providers/Microsoft.Web/sites/my-api",
+            "level": "Information",
+            "category": "FunctionExecutionLogs",
+            "message": "Function execution completed successfully",
+            "properties": {
+                "functionName": "HealthCheck",
+                "duration": 45
+            }
+        },
+        {
+            "correlationId": "mno-345",
+            "timestamp": "2026-01-29T10:04:00Z",
+            "resourceId": "/subscriptions/xxx/resourceGroups/prod-rg/providers/Microsoft.KeyVault/vaults/prod-kv",
+            "level": "Warning",
+            "category": "AuditEvent",
+            "message": "Multiple failed authentication attempts detected from IP 192.168.1.100",
+            "properties": {
+                "failedAttempts": 5,
+                "sourceIp": "192.168.1.100",
+                "operation": "SecretGet"
+            }
+        }
+    ]
+}

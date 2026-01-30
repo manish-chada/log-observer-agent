@@ -1,0 +1,10 @@
+.venv
+.env
+__pycache__
+
+*.md.resolved
+creation prompts.md
+RAG vs direct filter.md
+
+batch_analyzer_local.py
+
